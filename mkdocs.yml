@@ -1,0 +1,21 @@
+site_name: humandev-forecast
+site_description: Global HDI trajectory forecasting from public development data.
+site_url: https://muhtasim-munif-fahim.github.io/humandev-forecast/
+repo_url: https://github.com/Muhtasim-Munif-Fahim/humandev-forecast
+repo_name: Muhtasim-Munif-Fahim/humandev-forecast
+theme:
+  name: material
+  features:
+    - navigation.sections
+    - navigation.instant
+    - content.code.copy
+nav:
+  - Home: index.md
+  - Quickstart: quickstart.md
+  - Data Sources: data-sources.md
+  - API: api.md
+  - Release: release.md
+markdown_extensions:
+  - admonition
+  - pymdownx.highlight
+  - pymdownx.superfences
